@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 76,154.667278 L 250,63.332722 Z" style="stroke: rgb(14%,28%,41%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 250,63.332722 L 424,69.48514 Z" style="stroke: rgb(14%,28%,41%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="74" y="152.66727759198864" width="4" height="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="60.71" y="163.66727759198864" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,327) scale(1,-1)">100.00</text>
+			<text x="43.49" y="27" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">Previous close</text>
+			<rect x="248" y="61.332722408011364" width="4" height="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="237.49" y="72.33272240801136" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,144) scale(1,-1)">85.19</text>
+			<text x="219.70499999999998" y="27" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">Session open</text>
+			<rect x="422" y="67.4851399144235" width="4" height="4.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="411.49" y="78.4851399144235" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,156) scale(1,-1)">86.19</text>
+			<text x="393.155" y="27" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">Session close</text>
+			<text x="197.968" y="194" style="font-family: Helvetica; font-size: 12px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,388) scale(1,-1)">XLK on 2020-03-16</text>
+			<text x="174.555" y="7" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,14) scale(1,-1)">Price index (previous close = 100)</text>
+		</g>
+	</g>
+</svg>

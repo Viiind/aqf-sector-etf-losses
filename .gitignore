@@ -1,0 +1,13 @@
+/data/
+/results/
+/.venv/
+/.env
+/.env.*
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+*.zip
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db

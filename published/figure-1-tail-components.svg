@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="306" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 306" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="306"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-306)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 62,38 L 62,255 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="53.385" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">-2.5</text>
+			<path d="M 145.6,38 L 145.6,255 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="141.155" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">-2</text>
+			<path d="M 229.2,38 L 229.2,255 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="220.58499999999998" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">-1.5</text>
+			<path d="M 312.8,38 L 312.8,255 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="308.355" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">-1</text>
+			<path d="M 396.4,38 L 396.4,255 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="387.78499999999997" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">-0.5</text>
+			<path d="M 480,38 L 480,255 Z" style="stroke: rgb(14%,17%,20%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="477.22" y="23" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,46) scale(1,-1)">0</text>
+			<text x="18" y="242" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,484) scale(1,-1)">XLB</text>
+			<rect x="273.03618935533643" y="245" width="206.96381064466357" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="175.56350611673975" y="236" width="304.43649388326025" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="219" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,438) scale(1,-1)">XLE</text>
+			<rect x="189.01174845121082" y="222" width="290.9882515487892" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="96.7960134519526" y="213" width="383.2039865480474" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="196" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,392) scale(1,-1)">XLF</text>
+			<rect x="247.28202645535828" y="199" width="232.71797354464172" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="166.688514025867" y="190" width="313.311485974133" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="173" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,346) scale(1,-1)">XLI</text>
+			<rect x="293.62968911967306" y="176" width="186.37031088032694" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="179.74352186642307" y="167" width="300.25647813357693" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="150" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,300) scale(1,-1)">XLK</text>
+			<rect x="251.14083813625638" y="153" width="228.85916186374362" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="142.35026129747126" y="144" width="337.64973870252874" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="127" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,254) scale(1,-1)">XLP</text>
+			<rect x="373.76844741265404" y="130" width="106.23155258734596" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="248.70292614224505" y="121" width="231.29707385775495" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="104" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,208) scale(1,-1)">XLU</text>
+			<rect x="384.9329149014991" y="107" width="95.06708509850091" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="149.8922604546248" y="98" width="330.10773954537524" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="81" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,162) scale(1,-1)">XLV</text>
+			<rect x="351.37267688765087" y="84" width="128.62732311234913" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="208.0379907197486" y="75" width="271.96200928025144" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="18" y="58" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,116) scale(1,-1)">XLY</text>
+			<rect x="279.10693062753836" y="61" width="200.89306937246164" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<rect x="158.86513629831876" y="52" width="321.13486370168124" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<rect x="76" y="271" width="10" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,47%); fill-rule: evenodd;"/>
+			<text x="91" y="270.5" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,541) scale(1,-1)">Close to open</text>
+			<rect x="224" y="271" width="10" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,41%); fill-rule: evenodd;"/>
+			<text x="239" y="270.5" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,541) scale(1,-1)">Open to close</text>
+			<text x="144.395" y="6" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,17%,20%); stroke:none;" transform="translate(0,12) scale(1,-1)">Mean return component (log percentage points)</text>
+		</g>
+	</g>
+</svg>
